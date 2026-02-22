@@ -1,0 +1,62 @@
+The Blood Donor Matching System is a web-based application designed to connect blood donors with recipients efficiently based on blood group, location, and availability. The platform helps reduce delays in emergencies by providing quick and accurate donor matching.
+This system allows:
+Donors to register and manage their availability
+Recipients to search for matching donors
+Admin to manage users and requests
+🚀 Features
+👤 Donor
+Register and login securely
+Add blood group and location
+Update availability status
+View donation requests
+🔍 Recipient
+Search donors by:
+Blood group
+City / Location
+View donor contact details
+Send donation requests
+🛠 Admin
+Manage donors and recipients
+View all registered users
+Monitor donation activities
+🧠 Matching Logic
+The system matches donors based on:
+Blood group compatibility
+Geographic location
+Availability status
+Example:
+Recipient
+Compatible Donors
+A+
+A+, A-, O+, O-
+O-
+O- only
+AB+
+All blood groups
+🧰 Tech Stack
+Frontend
+HTML
+CSS
+JavaScript
+Backend
+Python (Flask)
+Database
+SQLite / MySQL
+Tools
+VS Code
+GitHub
+blood-donor-system/
+│
+├── static/
+│   ├── css/
+│   ├── js/
+│
+├── templates/
+│   ├── login.html
+│   ├── register.html
+│   ├── dashboard.html
+│
+├── app.py
+├── database.db
+├── requirements.txt
+└── README.md
